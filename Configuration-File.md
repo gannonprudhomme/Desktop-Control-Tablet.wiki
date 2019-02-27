@@ -1,4 +1,4 @@
-## Example configuration
+### Example configuration
 ```json
 {
   "host-ip": "192.168.1.77",
@@ -13,7 +13,7 @@
   "startModule": "volume-mixer",
 
   "audioDevices": ["DAC", "Sound Bar"],  
-  "modules": ["volume-mixer", "pc-stats", "light-control", "weather"],
+  "modules": ["volume-mixer", "pc-stats", "light-control"],
   
   "currentModules": [
     {
@@ -42,42 +42,32 @@
       "css": "light-control.css",
       "settings": "light-control.json",
       "requires-server": false
-    },.
-    {
-      "name": "Weather",
-      "id": "weather",
-      "script": "weather-control.js",
-      "css": "weather.css",
-      "settings": "weather.json",
-      "requires-server": false
     }
   ],
   
   "quickIcons": [
     {
       "id": "power-button",
-      "icon": "power-button.png",
-      "script": ""
+      "icon": "power-button.png"
     },
     {
       "id": "audio-device",
-      "icon": "volume.png",
-      "script": ""
+      "icon": "volume.png"
     },
     {
       "id": "screenshot", 
-      "icon": "photo-camera-filled.png",
-      "script": ""
+      "icon": "photo-camera-filled.png"
     }
   ]
 }
 
 ```
 
-## Settings for View-settings.json
-`host-ip`: [required] The IP of the Client, used for redirecting from Spotify.
-`remotes`: [optional] An array of the different remotes the client can connect to for the server,
-`use-toastify`: [optional] Boolean of whether you want to use [Toastify](https://github.com/aleab/toastify) for controlling Spotify playback. 
-`modules` :[required] An array of strings of the modules' ids you would like to use.
-`startModule`: [required] The module's ID you would like to have as the start module.
-`audioDevices`: [optional] An array of the audio devices that can be switched between.
+### Configuration Fields
+- `host-ip`: [required] The IP of the Client, used for redirecting from Spotify.
+- `remotes`: [optional] An array of the different remotes the client can connect to for the server,
+- `use-toastify`: [optional] Boolean of whether you want to use [Toastify](https://github.com/aleab/toastify) for controlling Spotify playback. 
+- `modules` :[required] An array of strings of the modules' ids you would like to use.
+- `startModule`: [required] The module's ID you would like to have as the start module.
+- `audioDevices`: [optional] An array of the audio devices that can be switched between.
+- `quickIcons`: [required] The icons that are shown in the top left of the view. 
