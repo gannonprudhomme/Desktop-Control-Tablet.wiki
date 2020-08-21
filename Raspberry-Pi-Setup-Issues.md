@@ -7,3 +7,5 @@ Solution: `export DISPLAY=:0`
 Add the script to `/etc/rc.local`. Alternatively, do the solution mentioned in [Running on Rasberry Pi Startup](https://github.com/gannonprudhomme/Desktop-Control-Tablet/wiki/Running-on-Raspberry-Pi-Startup)
 
 ### Prevent the Pi from sleeping
+
+Stack overflow: https://stackoverflow.com/a/49405686
