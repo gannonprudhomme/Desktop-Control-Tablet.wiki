@@ -9,3 +9,5 @@ Add the script to `/etc/rc.local`. Alternatively, do the solution mentioned in [
 ### Prevent the Pi from sleeping
 
 Stack overflow: https://stackoverflow.com/a/49405686
+
+## Hide the mouse
