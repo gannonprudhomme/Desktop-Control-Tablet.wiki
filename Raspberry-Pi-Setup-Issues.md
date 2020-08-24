@@ -10,4 +10,13 @@ Add the script to `/etc/rc.local`. Alternatively, do the solution mentioned in [
 
 Stack overflow: https://stackoverflow.com/a/49405686
 
+RasPi Forums: https://www.raspberrypi.org/forums/viewtopic.php?t=255163
+
+1) `sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`
+2) add the following lines:
+```
+@xset s off
+@xset -dpms
+```
+
 ## Hide the mouse
