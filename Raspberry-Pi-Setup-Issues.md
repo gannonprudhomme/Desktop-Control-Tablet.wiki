@@ -15,6 +15,7 @@ RasPi Forums: https://www.raspberrypi.org/forums/viewtopic.php?t=255163
 1) `sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`
 2) add the following lines:
 ```
+@export DISPLAY=:0 # Needed for RasPi touch screen
 @xset s off
 @xset -dpms
 ```
