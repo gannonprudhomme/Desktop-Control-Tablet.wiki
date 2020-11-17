@@ -21,3 +21,7 @@ RasPi Forums: https://www.raspberrypi.org/forums/viewtopic.php?t=255163
 ```
 
 ## Hide the mouse
+
+`sudo apt-get install unclutter`
+
+`unclutter -idle 0 &`
